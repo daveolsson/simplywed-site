@@ -1,6 +1,6 @@
 {
   "_comment": "APPEND-ONLY. Make 5976260 runs daily 20:00-20:30 (Make org time) and publishes posts[cursor] only once its post_at has passed; cursor (Data Store 199639) then +1. One post per day: post_at = that day at 00:00 Vancouver (08:00Z). Leave Wednesdays empty for Dave's reels. Single-image posts (1 file) go to CreatePostPhoto, 2+ files to CreateCarouselPhoto. | 2026-11-23: Dave dropped guide posts; guides 12/09/15 removed (positions 1-7 unchanged, cursor stays valid). No new guide posts. | 2026-11-23: inserted couple-fiona-shomari-day at position 8 (after heli, 1-7 unchanged) — first post in the @j7even_photography whole-day style Dave sent as the example. | 2026-11-23: added Teresa & Victor (27 Nov) and Bessie & Raymond (29 Nov) whole-day carousels. | 2026-11-24: Belinda & Paris + Nicole & Tanner rebuilt in the whole-day style (nov_bp3 / nov_nt3), same positions.",
-  "updated": "2026-11-24",
+  "updated": "2026-11-30",
   "cursor_note": "Data Store 'cursor' = next 1-based index to publish. Pilots occupy 1-3 (published 2026-11-12), so cursor starts at 4.",
   "posts": [
     {
@@ -588,8 +588,63 @@
       ]
     },
     {
+      "id": "couple-seema-mark-day",
+      "title": "Seema & Mark · the whole day",
+      "pillar": "Wedding",
+      "platform": "Instagram Feed",
+      "status": "Scheduled",
+      "post_at": "2026-12-01T08:00:00Z",
+      "published_at": null,
+      "blog": "",
+      "caption": "Celebrating\n\nSeema & Mark\n\nMehndi and a robe in the morning, vows under the chandeliers in the garden, and a red lehenga for the night. The whole day, start to finish.\n\n📍 UBC Botanical Garden\n\nPhoto + content @simplywedstudio",
+      "tags": "#ubcbotanicalgarden #vancouverwedding #indianwedding #weddingphotography #realwedding #simplywedstudio",
+      "files": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043733/simplywed-feed/ubc_sm_1.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043734/simplywed-feed/ubc_sm_2.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043735/simplywed-feed/ubc_sm_3.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043736/simplywed-feed/ubc_sm_4.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043737/simplywed-feed/ubc_sm_5.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043738/simplywed-feed/ubc_sm_6.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043739/simplywed-feed/ubc_sm_7.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043741/simplywed-feed/ubc_sm_8.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043742/simplywed-feed/ubc_sm_9.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043742/simplywed-feed/ubc_sm_10.jpg"
+        }
+      ],
+      "index": 14
+    },
+    {
       "id": "couple-christine-hugh-day",
-      "index": 14,
+      "index": 15,
       "title": "Christine & Hugh · the whole day",
       "pillar": "Wedding",
       "platform": "Instagram Feed",
@@ -644,7 +699,7 @@
     },
     {
       "id": "couple-nimi-jeff-engagement",
-      "index": 15,
+      "index": 16,
       "title": "Nimi & Jeff · the engagement",
       "pillar": "Engagement",
       "platform": "Instagram Feed",
@@ -691,7 +746,7 @@
     },
     {
       "id": "couple-honoria-kevin-elopement",
-      "index": 16,
+      "index": 17,
       "title": "Honoria & Kevin · a snow elopement",
       "pillar": "Wedding",
       "platform": "Instagram Feed",
@@ -742,7 +797,7 @@
     },
     {
       "id": "couple-lucinda-jonathan-engagement",
-      "index": 17,
+      "index": 18,
       "title": "Lucinda & Jonathan · the engagement",
       "pillar": "Engagement",
       "platform": "Instagram Feed",
@@ -797,7 +852,7 @@
     },
     {
       "id": "couple-angela-terry-engagement",
-      "index": 18,
+      "index": 19,
       "title": "Angela & Terry · winter engagement",
       "pillar": "Engagement",
       "platform": "Instagram Feed",
@@ -847,8 +902,82 @@
       ]
     },
     {
+      "id": "review-hannah",
+      "title": "Google review · Hannah, wedding planner",
+      "pillar": "Social proof",
+      "platform": "Instagram Feed",
+      "status": "Scheduled",
+      "post_at": "2026-12-11T08:00:00Z",
+      "published_at": null,
+      "blog": "",
+      "caption": "Planners see every photographer in the business. This one came from one of them.\n\nThank you, Hannah of @missus.events, for this one, and for having us on the team.\n\nIf your planner already likes working with us, half the day is sorted.",
+      "tags": "#vancouverweddingplanner #vancouverweddingphotographer #yvrwedding #simplywedstudio",
+      "files": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043762/simplywed-feed/review_hannah.jpg"
+        }
+      ],
+      "index": 20
+    },
+    {
+      "id": "couple-gwenda-stephen-day",
+      "title": "Gwenda & Stephen · the whole day",
+      "pillar": "Wedding",
+      "platform": "Instagram Feed",
+      "status": "Scheduled",
+      "post_at": "2026-12-12T08:00:00Z",
+      "published_at": null,
+      "blog": "",
+      "caption": "Celebrating\n\nGwenda & Stephen\n\nVows under a covered deck while it rained, a tunnel the wedding party jumped through, and the beach to finish. The whole day, start to finish.\n\nPhoto + content @simplywedstudio",
+      "tags": "#weddingphotography #realwedding #documentarywedding #candidweddingphotography #weddingstorytelling #vancouverwedding #vancouverweddingphotographer #bcweddingphotographer #simplywedstudio",
+      "files": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043744/simplywed-feed/ubc_gs_1.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043745/simplywed-feed/ubc_gs_2.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043746/simplywed-feed/ubc_gs_3.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043747/simplywed-feed/ubc_gs_4.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043748/simplywed-feed/ubc_gs_5.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043749/simplywed-feed/ubc_gs_6.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043750/simplywed-feed/ubc_gs_7.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043751/simplywed-feed/ubc_gs_8.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043752/simplywed-feed/ubc_gs_9.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043752/simplywed-feed/ubc_gs_10.jpg"
+        }
+      ],
+      "index": 21
+    },
+    {
       "id": "couple-anny-peter-prewedding",
-      "index": 19,
+      "index": 22,
       "title": "Anny & Peter · prewedding, day and night",
       "pillar": "Engagement",
       "platform": "Instagram Feed",
@@ -899,7 +1028,7 @@
     },
     {
       "id": "couple-aneeta-christian-engagement",
-      "index": 20,
+      "index": 23,
       "title": "Aneeta & Christian · the engagement",
       "pillar": "Engagement",
       "platform": "Instagram Feed",
@@ -949,8 +1078,59 @@
       ]
     },
     {
+      "id": "couple-natalia-ryan-day",
+      "title": "Natalia & Ryan · the whole day",
+      "pillar": "Wedding",
+      "platform": "Instagram Feed",
+      "status": "Scheduled",
+      "post_at": "2026-12-21T08:00:00Z",
+      "published_at": null,
+      "blog": "",
+      "caption": "Celebrating\n\nNatalia & Ryan\n\nA veil long enough to lose a field in, a long table under the vines, and a tent that stayed lit for the dancing. The whole day, start to finish.\n\nPhoto + content @simplywedstudio",
+      "tags": "#weddingphotography #realwedding #documentarywedding #candidweddingphotography #weddingstorytelling #vancouverwedding #vancouverweddingphotographer #bcweddingphotographer #simplywedstudio",
+      "files": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043753/simplywed-feed/ubc_nr_1.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043754/simplywed-feed/ubc_nr_2.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043755/simplywed-feed/ubc_nr_3.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043756/simplywed-feed/ubc_nr_4.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043757/simplywed-feed/ubc_nr_5.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043758/simplywed-feed/ubc_nr_6.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043759/simplywed-feed/ubc_nr_7.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043761/simplywed-feed/ubc_nr_8.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://res.cloudinary.com/d7tyauvr/image/upload/v1796043762/simplywed-feed/ubc_nr_9.jpg"
+        }
+      ],
+      "index": 24
+    },
+    {
       "id": "couple-heli-proposal-part-two",
-      "index": 21,
+      "index": 25,
       "title": "Heli proposal · part two",
       "pillar": "Proposal",
       "platform": "Instagram Feed",
@@ -993,7 +1173,7 @@
     },
     {
       "id": "couple-fiona-shomari-engagement",
-      "index": 22,
+      "index": 26,
       "title": "Fiona & Shomari · the engagement",
       "pillar": "Engagement",
       "platform": "Instagram Feed",
