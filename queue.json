@@ -1,6 +1,6 @@
 {
   "_comment": "APPEND-ONLY. Make 5976260 runs daily 20:00-20:30 (Make org time) and publishes posts[cursor] only once its post_at has passed; cursor (Data Store 199639) then +1. One post per day: post_at = that day at 00:00 Vancouver (08:00Z). Leave Wednesdays empty for Dave's reels. Single-image posts (1 file) go to CreatePostPhoto, 2+ files to CreateCarouselPhoto. | 2026-11-23: Dave dropped guide posts; guides 12/09/15 removed (positions 1-7 unchanged, cursor stays valid). No new guide posts. | 2026-11-23: inserted couple-fiona-shomari-day at position 8 (after heli, 1-7 unchanged) — first post in the @j7even_photography whole-day style Dave sent as the example. | 2026-11-23: added Teresa & Victor (27 Nov) and Bessie & Raymond (29 Nov) whole-day carousels. | 2026-11-24: Belinda & Paris + Nicole & Tanner rebuilt in the whole-day style (nov_bp3 / nov_nt3), same positions.",
-  "updated": "2026-11-30",
+  "updated": "2026-12-13",
   "cursor_note": "Data Store 'cursor' = next 1-based index to publish. Pilots occupy 1-3 (published 2026-11-12), so cursor starts at 4.",
   "posts": [
     {
@@ -985,7 +985,7 @@
       "post_at": "2026-12-14T08:00:00Z",
       "published_at": null,
       "blog": "",
-      "caption": "Celebrating\n\nAnny & Peter\n\nA white gown on the seawall by day, a lilac one under the streetlights by night.\n\nPhoto + content @simplywedstudio",
+      "caption": "A white gown on the seawall by day, a lilac one under the streetlights by night.\n\nPhoto + content @simplywedstudio",
       "tags": "#preweddingshoot #prewedding #vancouverprewedding #engagementsession #candidmoments #vancouverweddingphotographer #bcweddingphotographer #simplywedstudio",
       "files": [
         {
@@ -1036,7 +1036,7 @@
       "post_at": "2026-12-17T08:00:00Z",
       "published_at": null,
       "blog": "",
-      "caption": "Celebrating\n\nAneeta & Christian\n\nRocks, an umbrella that came out for the drizzle, and the beach until the light went blue.\n\nPhoto + content @simplywedstudio",
+      "caption": "Rocks, an umbrella that came out for the drizzle, and the beach until the light went blue.\n\nPhoto + content @simplywedstudio",
       "tags": "#engagementphotos #vancouverengagement #engagementsession #candidmoments #unposedengagement #vancouverweddingphotographer #bcweddingphotographer #simplywedstudio",
       "files": [
         {
@@ -1086,7 +1086,7 @@
       "post_at": "2026-12-21T08:00:00Z",
       "published_at": null,
       "blog": "",
-      "caption": "Celebrating\n\nNatalia & Ryan\n\nA veil long enough to lose a field in, a long table under the vines, and a tent that stayed lit for the dancing. The whole day, start to finish.\n\nPhoto + content @simplywedstudio",
+      "caption": "A veil long enough to lose a field in, a long table under the vines, and a tent that stayed lit for the dancing. The whole day, start to finish.\n\nPhoto + content @simplywedstudio",
       "tags": "#weddingphotography #realwedding #documentarywedding #candidweddingphotography #weddingstorytelling #vancouverwedding #vancouverweddingphotographer #bcweddingphotographer #simplywedstudio",
       "files": [
         {
@@ -1181,7 +1181,7 @@
       "post_at": "2026-12-26T08:00:00Z",
       "published_at": null,
       "blog": "",
-      "caption": "Celebrating\n\nFiona & Shomari\n\nBefore the wedding: the harbour at noon, the park in the afternoon, the beach at sunset.\n\nPhoto + content @simplywedstudio",
+      "caption": "Before the wedding: the harbour at noon, the park in the afternoon, the beach at sunset.\n\nPhoto + content @simplywedstudio",
       "tags": "#engagementphotos #vancouverengagement #engagementsession #candidmoments #unposedengagement #vancouverweddingphotographer #bcweddingphotographer #simplywedstudio",
       "files": [
         {
