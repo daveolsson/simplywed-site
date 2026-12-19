@@ -96,6 +96,16 @@
        carries a little more weight to keep the headline crisp */
     .hero .veil{background:linear-gradient(180deg,rgba(24,26,29,.46),rgba(24,26,29,.06) 30%,rgba(24,26,29,.44) 60%,rgba(24,26,29,.8));}
   }
+  /* REVIEWS (real Google reviews, first names only) */
+  .reviews{background:var(--cloud);}
+  .reviews .head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:36px;}
+  .reviews h2{font-family:'Fraunces',serif;font-weight:200;font-size:clamp(30px,3.6vw,42px);letter-spacing:-.02em;line-height:1.15;margin-top:14px;}
+  .reviews .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);}
+  .reviews blockquote{margin:0;border-top:1px solid var(--line);padding-top:22px;}
+  .reviews blockquote p{font-family:'Fraunces',serif;font-weight:300;font-size:20px;line-height:1.45;color:var(--ink);}
+  .reviews .who{display:block;margin-top:14px;font:500 11px 'Jost';letter-spacing:.2em;text-transform:uppercase;color:var(--soft);}
+  .reviews .stars{color:var(--cyan);letter-spacing:.15em;font-size:13px;}
+  @media (max-width:860px){.reviews .grid{grid-template-columns:1fr;}}
 </style>
 <link rel="canonical" href="https://simplywedstudio.com/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -330,10 +340,23 @@
 </div>
 </section>
 
+<!-- REVIEWS: verbatim Google reviews, first names only -->
+<section class="reviews"><div class="wrap">
+  <div class="head" data-rv>
+    <div><span class="eyebrow">Google reviews &middot; 5.0</span><h2>In their words</h2></div>
+    <a class="btn btn-ghost-light" href="https://g.page/r/CfG8nxle7F3TEBM" target="_blank" rel="noopener">Read them all &rarr;</a>
+  </div>
+  <div class="grid" data-rv>
+    <blockquote><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>&ldquo;He has the coolest personality and makes you feel like you've been best friends forever.&rdquo;</p><span class="who">Shania &middot; wedding</span></blockquote>
+    <blockquote><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>&ldquo;Great service, beautiful photos and a very quick turnaround.&rdquo;</p><span class="who">Karen &middot; city hall wedding</span></blockquote>
+    <blockquote><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>&ldquo;When I have them on the team, I know I can relax and rely on them.&rdquo;</p><span class="who">Hannah &middot; wedding planner</span></blockquote>
+  </div>
+</div></section>
+
 <!-- CLOSER -->
 <section class="closer on-dark"><div class="grid">
   <div class="txt" data-rv>
-    <span class="eyebrow on-dark">Now booking 2026 &amp; 2027</span>
+    <span class="eyebrow on-dark">Now booking 2027 &amp; 2028</span>
     <h2>Let's turn your day into <span class="italic-cyan">something lasting.</span></h2>
     <p>Date locked in or still dreaming, tell me a little about it and I'll come back with what makes sense.</p>
     <div><a class="btn btn-cyan" href="contact.html">Start a conversation</a></div>
