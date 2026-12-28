@@ -94,6 +94,14 @@
   footer .fcol a{display:block;color:#D4D7DA;font-size:14px;padding:6px 0;} footer .fcol a:hover{color:var(--cyan);}
   footer .copy{border-top:1px solid var(--ink-line);margin-top:34px;padding-top:22px;font-size:12px;color:#6C7278;}
   @media(max-width:860px){.nav{display:none;} .menu-btn{display:block;} footer .cols{grid-template-columns:1fr;gap:30px;}}
+  /* page change, same as style.css (this page carries its own styles) */
+  @media (prefers-reduced-motion: no-preference){
+    @view-transition{navigation:auto;}
+    ::view-transition-old(root){animation:vtOut .28s ease both;}
+    ::view-transition-new(root){animation:vtIn .6s cubic-bezier(.2,.7,.2,1) .12s both;}
+  }
+  @keyframes vtOut{to{opacity:0;}}
+  @keyframes vtIn{from{opacity:0;transform:translateY(18px);}}
 </style>
 <link rel="canonical" href="https://simplywedstudio.com/contact.html">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
