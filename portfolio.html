@@ -12,8 +12,8 @@
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Portfolio — SimplyWed Studio | Vancouver Wedding &amp; Elopement Photography</title>
-<meta name="description" content="Editorial wedding, elopement and engagement photography across Vancouver and the Sea-to-Sky. Full-bleed galleries of real days.">
+<title>Vancouver Wedding &amp; Elopement Portfolio | SimplyWed Studio</title>
+<meta name="description" content="See real Vancouver weddings, elopements and engagements, from full ceremonies to just the two of you at Siwash Rock. Photographed by SimplyWed Studio.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,200;0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,200;1,9..144,300;1,9..144,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
@@ -28,7 +28,7 @@ addEventListener('pagereveal',function(e){
   var from=window.navigation&&navigation.activation&&navigation.activation.from;
   if(!from||!/\/(index\.html)?([?#]|$)/.test(from.url)) return;
   var f=document.querySelector(location.hash+' .feature img'); if(!f) return;
-  f.style.viewTransitionName='photo';
+  f.loading='eager'; f.style.viewTransitionName='photo';
   e.viewTransition.finished.then(function(){f.style.viewTransitionName='';});
 });
 </script>
@@ -45,6 +45,8 @@ addEventListener('pagereveal',function(e){
   .cat .intro{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:34px;}
   .cat h2{font-family:'Fraunces',serif;font-weight:200;font-size:clamp(34px,5vw,60px);letter-spacing:-.02em;line-height:1.05;}
   .cat .intro p{font-size:15px;color:var(--soft);max-width:360px;}
+
+  .cat .intro p a{text-decoration:underline;text-underline-offset:3px;}
 
   /* full-bleed cinematic feature */
   /* Height is viewport-based, so on a wide-but-short window (1920x900) the band
@@ -97,13 +99,13 @@ addEventListener('pagereveal',function(e){
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="SimplyWed Studio">
-  <meta property="og:title" content="Portfolio — SimplyWed Studio | Vancouver Wedding &amp; Elopement Photography">
-  <meta property="og:description" content="Editorial wedding, elopement and engagement photography across Vancouver and the Sea-to-Sky. Full-bleed galleries of real days.">
+  <meta property="og:title" content="Vancouver Wedding &amp; Elopement Portfolio | SimplyWed Studio">
+  <meta property="og:description" content="See real Vancouver weddings, elopements and engagements, from full ceremonies to just the two of you at Siwash Rock. Photographed by SimplyWed Studio.">
   <meta property="og:image" content="https://simplywedstudio.com/images/nc-day-ceremony.jpg">
   <meta property="og:url" content="https://simplywedstudio.com/portfolio.html">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Portfolio — SimplyWed Studio | Vancouver Wedding &amp; Elopement Photography">
-  <meta name="twitter:description" content="Editorial wedding, elopement and engagement photography across Vancouver and the Sea-to-Sky. Full-bleed galleries of real days.">
+  <meta name="twitter:title" content="Vancouver Wedding &amp; Elopement Portfolio | SimplyWed Studio">
+  <meta name="twitter:description" content="See real Vancouver weddings, elopements and engagements, from full ceremonies to just the two of you at Siwash Rock. Photographed by SimplyWed Studio.">
   <meta name="twitter:image" content="https://simplywedstudio.com/images/nc-day-ceremony.jpg">
 
 <script type="application/ld+json">
@@ -174,7 +176,7 @@ addEventListener('pagereveal',function(e){
 </nav>
 
 <section class="phead"><div class="wrap">
-  <span class="eyebrow on-dark">Selected galleries</span>
+  <span class="eyebrow on-dark">Vancouver weddings &amp; elopements</span>
   <h1>Real days, <em>quietly</em> told.</h1>
   <p>Weddings, elopements and engagements across Vancouver and the Sea-to-Sky, shot for the details you obsessed over and the moments you didn't see coming.</p>
   <div class="jump">
@@ -186,22 +188,22 @@ addEventListener('pagereveal',function(e){
 <section class="cat" id="weddings"><div class="wrap">
   <div class="intro">
     <div><span class="eyebrow">01 — Weddings</span><h2 style="margin-top:12px;">The whole day.</h2></div>
-    <p>Getting ready through the last dance. The ceremony, the room full of people who showed up, the details on the table.</p>
+    <p>Getting ready through the last dance. The ceremony, the room full of people who showed up, the details on the table. <a href="blog/wedding-day-timeline-vancouver.html">Plan a day that doesn't run late</a>.</p>
   </div>
 </div>
 <div class="feature" data-grow>
-  <img src="images/nc-day-ceremony.jpg" alt="Lakeside ceremony with guests seated under the trees" style="--opd:center 45%;">
+  <img src="images/web/nc-day-ceremony.jpg" alt="Lakeside ceremony with guests seated under the trees" style="--opd:center 45%;" width="1800" height="1200" fetchpriority="high">
   <div class="cap"><div class="e">Featured · Fiona &amp; Shomari</div><div class="t">The ceremony</div></div>
 </div>
 <div class="wrap"><div class="support">
-  <div class="s wide" data-wipe><img src="images/nc-day-reception.jpg" alt="Reception in the barrel room, long tables under the chandeliers" style="--opd:center 50%;"></div>
-  <div class="s" data-wipe><img src="images/nc-wed-lace.jpg" alt="A hand on her face, lace sleeves" style="--opd:center 21%;"></div>
-  <div class="s wide" data-wipe><img src="images/nc-day-recessional.jpg" alt="Back up the aisle to a room full of applause" style="--opd:center center;"></div>
-  <div class="s" data-wipe><img src="images/nc-wed-laughing.jpg" alt="Caught laughing in the afternoon sun" style="--opd:center 0%;"></div>
-  <div class="s wide" data-wipe><img src="images/nc-flat-suite.jpg" alt="Invitation suite, ring boxes and florals laid out"></div>
-  <div class="s" data-wipe><img src="images/nc-wed-videocall.jpg" alt="Holding up a phone so someone far away could be there too" style="--opd:center 0%;"></div>
-  <div class="s wide" data-wipe><img src="images/nc-day-firstdance.jpg" alt="First dance under the chandeliers, guests watching from the tables" style="--opd:center center;"></div>
-  <div class="s" data-wipe><img src="images/nc-wed-toast.jpg" alt="A glass each, just after the ceremony" style="--opd:center 100%;"></div>
+  <div class="s wide" data-wipe><img src="images/web/nc-day-reception.jpg" alt="Reception in the barrel room, long tables under the chandeliers" style="--opd:center 50%;" width="1500" height="1000" loading="lazy" decoding="async"></div>
+  <div class="s" data-wipe><img src="images/web/nc-wed-lace.jpg" alt="A hand on her face, lace sleeves" style="--opd:center 21%;" width="1000" height="1500" loading="lazy" decoding="async"></div>
+  <div class="s wide" data-wipe><img src="images/web/nc-day-recessional.jpg" alt="Back up the aisle to a room full of applause" style="--opd:center center;" width="1500" height="1000" loading="lazy" decoding="async"></div>
+  <div class="s" data-wipe><img src="images/web/nc-wed-laughing.jpg" alt="Caught laughing in the afternoon sun" style="--opd:center 0%;" width="1000" height="1500" loading="lazy" decoding="async"></div>
+  <div class="s wide" data-wipe><img src="images/web/nc-flat-suite.jpg" alt="Invitation suite, ring boxes and florals laid out" width="1500" height="1000" loading="lazy" decoding="async"></div>
+  <div class="s" data-wipe><img src="images/web/nc-wed-videocall.jpg" alt="Holding up a phone so someone far away could be there too" style="--opd:center 0%;" width="1000" height="1500" loading="lazy" decoding="async"></div>
+  <div class="s wide" data-wipe><img src="images/web/nc-day-firstdance.jpg" alt="First dance under the chandeliers, guests watching from the tables" style="--opd:center center;" width="1500" height="1000" loading="lazy" decoding="async"></div>
+  <div class="s" data-wipe><img src="images/web/nc-wed-toast.jpg" alt="A glass each, just after the ceremony" style="--opd:center 100%;" width="1000" height="1500" loading="lazy" decoding="async"></div>
 </div></div>
 </section>
 
@@ -209,20 +211,20 @@ addEventListener('pagereveal',function(e){
 <section class="cat" id="elopements"><div class="wrap">
   <div class="intro">
     <div><span class="eyebrow">02 — Elopements</span><h2 style="margin-top:12px;">Just the two of you.</h2></div>
-    <p>Mountaintops, coastlines, forest and fresh snow. Nobody else there but the two of you.</p>
+    <p>Mountaintops, coastlines, forest and fresh snow. Nobody else there but the two of you. <a href="blog/the-best-elopement-locations-in-vancouver.html">See the best Vancouver elopement locations</a>.</p>
   </div>
 </div>
 <div class="feature" data-grow>
-  <img src="images/elope-epic.jpg" alt="Couple walking the shoreline spit toward the mountains, framed by leaves" style="--opd:43% 60%;--opm:42% center;">
+  <img src="images/web/elope-epic.jpg" alt="Couple walking the shoreline spit toward the mountains, framed by leaves" style="--opd:43% 60%;--opm:42% center;" width="1800" height="1200" loading="lazy" decoding="async">
   <div class="cap"><div class="e">Featured · Sea-to-Sky</div><div class="t">Rachael &amp; Eddy</div></div>
 </div>
 <div class="wrap"><div class="support">
-  <div class="s wide" data-wipe><img src="images/loc-forest-path.jpg" alt="Just the two of them on the forest path" style="--opd:center center;"></div>
-  <div class="s" data-wipe><img src="images/nc-elo-siwash.jpg" alt="At the base of Siwash Rock at dusk" style="--opd:center 100%;"></div>
-  <div class="s wide" data-wipe><img src="images/nc-elo-snow.jpg" alt="Fresh snow, a veil, and nobody else around" style="--opd:center center;"></div>
-  <div class="s" data-wipe><img src="images/nc-elo-forest.jpg" alt="Walking out through the woods, black and white" style="--opd:center 100%;"></div>
-  <div class="s wide" data-wipe><img src="images/he-umbrella-close.jpg" alt="Sheltering together under one umbrella" style="--opd:center center;"></div>
-  <div class="s" data-wipe><img src="images/nc-elo-shore.jpg" alt="On the rocks with the mountains behind" style="--opd:center 0%;"></div>
+  <div class="s wide" data-wipe><img src="images/web/loc-forest-path.jpg" alt="Just the two of them on the forest path" style="--opd:center center;" width="1500" height="1000" loading="lazy" decoding="async"></div>
+  <div class="s" data-wipe><img src="images/web/nc-elo-siwash.jpg" alt="At the base of Siwash Rock at dusk" style="--opd:center 100%;" width="1000" height="1499" loading="lazy" decoding="async"></div>
+  <div class="s wide" data-wipe><img src="images/web/nc-elo-snow.jpg" alt="Fresh snow, a veil, and nobody else around" style="--opd:center center;" width="1500" height="1000" loading="lazy" decoding="async"></div>
+  <div class="s" data-wipe><img src="images/web/nc-elo-forest.jpg" alt="Walking out through the woods, black and white" style="--opd:center 100%;" width="1000" height="1500" loading="lazy" decoding="async"></div>
+  <div class="s wide" data-wipe><img src="images/web/he-umbrella-close.jpg" alt="Sheltering together under one umbrella" style="--opd:center center;" width="1500" height="1000" loading="lazy" decoding="async"></div>
+  <div class="s" data-wipe><img src="images/web/nc-elo-shore.jpg" alt="On the rocks with the mountains behind" style="--opd:center 0%;" width="1000" height="1500" loading="lazy" decoding="async"></div>
 </div></div>
 </section>
 
@@ -230,21 +232,21 @@ addEventListener('pagereveal',function(e){
 <section class="cat" id="engagements"><div class="wrap">
   <div class="intro">
     <div><span class="eyebrow">03 — Engagements</span><h2 style="margin-top:12px;">Before the day.</h2></div>
-    <p>An hour or two, golden light, and the two of you figuring out you're actually doing this.</p>
+    <p>An hour or two, golden light, and the two of you figuring out you're actually doing this. <a href="blog/engagement-photo-locations-vancouver.html">Find a spot for your engagement photos</a>.</p>
   </div>
 </div>
 <div class="feature" data-grow>
-  <img src="images/cy-autumn-laugh.jpg" alt="Laughing together on an autumn afternoon" style="--opd:center 27%;--opm:48% center;">
+  <img src="images/web/cy-autumn-laugh.jpg" alt="Laughing together on an autumn afternoon" style="--opd:center 27%;--opm:48% center;" width="1800" height="1201" loading="lazy" decoding="async">
   <div class="cap"><div class="e">Featured · False Creek</div><div class="t">Cindy &amp; Anthony</div></div>
 </div>
 <div class="wrap"><div class="support">
-  <div class="s wide" data-wipe><img src="images/wy-twirl-leaves.jpg" alt="Twirling through the autumn leaves"></div>
-  <div class="s" data-wipe><img src="images/sr-blossom-foreheads.jpg" alt="Under the cherry blossom in spring" style="--opd:center 96%;"></div>
-  <div class="s" data-wipe><img src="images/lj-maple-embrace.jpg" alt="Autumn maples in Steveston" style="--opd:center 20%;"></div>
-  <div class="s" data-wipe><img src="images/ca-golden-field.jpg" alt="Golden hour in the long grass" style="--opd:center 100%;"></div>
-  <div class="s" data-wipe><img src="images/nc-eng-fs-shore.jpg" alt="A quiet moment on the rocks" style="--opd:center 4%;"></div>
-  <div class="s wide" data-wipe><img src="images/nc-eng-w2.jpg" alt="Under the cherry blossom canopy" style="--opd:center center;"></div>
-  <div class="s" data-wipe><img src="images/nc-eng-laugh.jpg" alt="Caught mid laugh" style="--opd:center 3%;"></div>
+  <div class="s wide" data-wipe><img src="images/web/wy-twirl-leaves.jpg" alt="Twirling through the autumn leaves" width="1500" height="1000" loading="lazy" decoding="async"></div>
+  <div class="s" data-wipe><img src="images/web/sr-blossom-foreheads.jpg" alt="Under the cherry blossom in spring" style="--opd:center 96%;" width="1000" height="1500" loading="lazy" decoding="async"></div>
+  <div class="s" data-wipe><img src="images/web/lj-maple-embrace.jpg" alt="Autumn maples in Steveston" style="--opd:center 20%;" width="1000" height="1499" loading="lazy" decoding="async"></div>
+  <div class="s" data-wipe><img src="images/web/ca-golden-field.jpg" alt="Golden hour in the long grass" style="--opd:center 100%;" width="1000" height="1499" loading="lazy" decoding="async"></div>
+  <div class="s" data-wipe><img src="images/web/nc-eng-fs-shore.jpg" alt="A quiet moment on the rocks" style="--opd:center 4%;" width="1000" height="1500" loading="lazy" decoding="async"></div>
+  <div class="s wide" data-wipe><img src="images/web/nc-eng-w2.jpg" alt="Under the cherry blossom canopy" style="--opd:center center;" width="1500" height="1000" loading="lazy" decoding="async"></div>
+  <div class="s" data-wipe><img src="images/web/nc-eng-laugh.jpg" alt="Caught mid laugh" style="--opd:center 3%;" width="1000" height="1500" loading="lazy" decoding="async"></div>
 </div></div>
 </section>
 
