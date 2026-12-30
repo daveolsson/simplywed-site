@@ -12,8 +12,8 @@
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Enquire — SimplyWed Studio | Vancouver Wedding Photography</title>
-<meta name="description" content="Tell me about your day. Every enquiry gets a real reply from Dave at SimplyWed Studio — usually within 24 hours.">
+<title>Contact a Vancouver Wedding Photographer | SimplyWed Studio</title>
+<meta name="description" content="Check your date with Dave at SimplyWed Studio, a Vancouver wedding and elopement photographer. Every enquiry gets a real reply, usually within 24 hours.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,200;0,9..144,300;0,9..144,400;1,9..144,300&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
@@ -94,6 +94,14 @@
   footer .fcol a{display:block;color:#D4D7DA;font-size:14px;padding:6px 0;} footer .fcol a:hover{color:var(--cyan);}
   footer .copy{border-top:1px solid var(--ink-line);margin-top:34px;padding-top:22px;font-size:12px;color:#6C7278;}
   @media(max-width:860px){.nav{display:none;} .menu-btn{display:block;} footer .cols{grid-template-columns:1fr;gap:30px;}}
+  /* page change, same as style.css (this page carries its own styles) */
+  @media (prefers-reduced-motion: no-preference){
+    @view-transition{navigation:auto;}
+    ::view-transition-old(root){animation:vtOut .28s ease both;}
+    ::view-transition-new(root){animation:vtIn .6s cubic-bezier(.2,.7,.2,1) .12s both;}
+  }
+  @keyframes vtOut{to{opacity:0;}}
+  @keyframes vtIn{from{opacity:0;transform:translateY(18px);}}
 </style>
 <link rel="canonical" href="https://simplywedstudio.com/contact.html">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -101,13 +109,13 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="SimplyWed Studio">
-  <meta property="og:title" content="Enquire — SimplyWed Studio | Vancouver Wedding Photography">
-  <meta property="og:description" content="Tell me about your day. Every enquiry gets a real reply from Dave at SimplyWed Studio — usually within 24 hours.">
+  <meta property="og:title" content="Contact a Vancouver Wedding Photographer | SimplyWed Studio">
+  <meta property="og:description" content="Check your date with Dave at SimplyWed Studio, a Vancouver wedding and elopement photographer. Every enquiry gets a real reply, usually within 24 hours.">
   <meta property="og:image" content="https://simplywedstudio.com/images/sn-summer-golden-bench.jpg">
   <meta property="og:url" content="https://simplywedstudio.com/contact.html">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Enquire — SimplyWed Studio | Vancouver Wedding Photography">
-  <meta name="twitter:description" content="Tell me about your day. Every enquiry gets a real reply from Dave at SimplyWed Studio — usually within 24 hours.">
+  <meta name="twitter:title" content="Contact a Vancouver Wedding Photographer | SimplyWed Studio">
+  <meta name="twitter:description" content="Check your date with Dave at SimplyWed Studio, a Vancouver wedding and elopement photographer. Every enquiry gets a real reply, usually within 24 hours.">
   <meta name="twitter:image" content="https://simplywedstudio.com/images/sn-summer-golden-bench.jpg">
 
 <script type="application/ld+json">
